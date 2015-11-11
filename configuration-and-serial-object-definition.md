@@ -1,5 +1,3 @@
-### Configuration and serial object definition
-
 Due to the complex structure of the HardwareSerialRS485 template class, the specifications of the derived HardwareSerialRS485_<*n*> classes and Serial<*n*> objects are given by C preprocessor macros. Through this mechanism, declaration and implementation of the HardwareSerialRS485 classes and objects can be made consistent without having to modify multiple locations.
 
 The header file `HardwareSerialRS485_configuration.h` provides the definitions for the HardwareSerialRS485 classes associated with the potential hardware USART devices. For a HardwareSerialRS485_<*n*> class to be created, both a RS485configuration_HardwareSerialRS485<*n*> definition and a USART<*n*> device should exists.
