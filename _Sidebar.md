@@ -1,6 +1,8 @@
-### In development
-
 #### [Introduction](Home)
+* [Hardware Connection](hardware-connection)
+* [Software Capabilities](software-capabilities)
+* [Example Code](example-code)
+* [Host Interface](host-interface)
 
 #### [Software description](software-description)
 
