@@ -1,5 +1,3 @@
-#### Leonardo and Micro Support
-
 With version V2.0 support has been added for the Atmega32u4 based Leonardo and Micro boards.
 In this case RS485 communications is controlled by the Serial1 object. The possibility to switch Serial1 between RS232 or RS485 mode still exists. However, as the Leonardo and Micro do not connect the Rx/Tx pins to an on-board RS232/USB converter, there is no real usage for this switching capability, unless you want to hook up an external RS232/USB interface (e.g. https://store.arduino.cc/product/A000059).
 
