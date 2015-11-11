@@ -14,6 +14,6 @@
 #### [Future developments](future-developments)
 * [Bugs](bugs)
 * [Features and Limitation](features-and-limitation)
-* [Implementation Improvements](implementation-improvements)
-* [New Developments](new-developments)
+* [New Developments](implementation-improvements)
 
+#### [About the author](about the author)
