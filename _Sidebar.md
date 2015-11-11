@@ -7,7 +7,7 @@
 #### [Software description](software-description)
 
 #### [Installation and Deployment](installation-and-deployment)
-* [Configuration and Serial Object Definitions](configuration-and-serial-object-definition)
+* [Serial Object Definitions](configuration-and-serial-object-definition)
 * [User Adaptations](user-adaptations)
 * [RS485CommandResponse](RS485CommandResponse)
 * [Leonardo and Micro Support](Leonardo-Micro-Support)
