@@ -1,5 +1,3 @@
-### Message oriented transmission support:
-
 With version V2.0 support has been added for message oriented transmission through a transaction mechanism. To this purpose two new methods have been added to the HardwareSerialRS485 class. Note that these method calls have no effect if the RS485 transmission mode is not active.
 
 ````cpp
