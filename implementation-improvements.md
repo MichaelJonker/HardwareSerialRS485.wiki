@@ -1,5 +1,3 @@
-### Implementation improvements
-
 Apart from the various todo comments embedded in the current software, there are a few more global developments that are discussed here.
 
 
