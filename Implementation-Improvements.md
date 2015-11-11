@@ -27,6 +27,6 @@ Note: if pin IPC1 is unused, one could connect IPC1 with RD and produce a snapsh
 
 An adaptation of the local firmware in the FTDI interface could be considered. However, FTDI does not provide off-hand support for modifying the local firmware. Moreover, the adaptation of this firmware is most likely not an easy task.
 
-The preferred solution is to make a new interface/gateway based on an Arduino Micro (which deploys the Atmega32U4 chip) in conjunction with an RS485 transceiver. The current software can be used to implement a USB - RS485 converter with collision detection and collision avoidance. **_A first version is available in the example sketch RS485_USB_**. A hardware realization is visible in ![fig](ref)
+The preferred solution is to make a new interface/gateway based on an Arduino Micro (which deploys the Atmega32U4 chip) in conjunction with an RS485 transceiver. The current software can be used to implement a USB - RS485 converter with collision detection and collision avoidance. **_A first version is available in the example sketch RS485_USB_**. A hardware realization is shown in [fig](ref).
 
 **_Supervisor communication application:_** A host supervisor communication application, running on Android, which can interact with the slaves and record the full network traffic, will be published as an independent project.
