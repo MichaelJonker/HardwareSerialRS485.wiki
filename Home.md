@@ -1,6 +1,6 @@
 Welcome to the HardwareSerialRS485 wiki!
 
-Work in progress ...
+_** Attention: Work in progress ...**_
 
 
 # Arduino RS485 communication software
