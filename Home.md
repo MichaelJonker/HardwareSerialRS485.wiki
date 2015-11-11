@@ -11,8 +11,7 @@ This project provides a software suite to support the use of an RS485 transceive
 
 Project page: https://github.com/MichaelJonker/HardwareSerialRS485
 
-### Release history
-
+Release history: https://github.com/MichaelJonker/HardwareSerialRS485/releases
 
 ### Hardware connection
 
