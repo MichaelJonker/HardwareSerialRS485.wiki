@@ -1,5 +1,3 @@
-### User adaptations
-
 There are several ways to tailor the Serial Object defintion:
 
 * The recommended way is to define your own configurations by adding a boards.txt file. This mechanism provides sufficient means to configure 99% of your needs. This option is explained in full detail below.
