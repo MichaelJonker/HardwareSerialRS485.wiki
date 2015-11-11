@@ -1,5 +1,3 @@
-## Detailed software description
-
 You may want to skip this chapter if you do not want (and need) to know these details (with a possible exception for the sections on HardwareSerialRS485, HardwareSerialRS485_configuration and RS485CommandResponse).
 
 **Preamble:**
