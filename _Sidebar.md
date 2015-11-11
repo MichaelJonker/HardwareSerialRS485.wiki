@@ -6,5 +6,5 @@
 * [Bugs](bugs.md)
 * [Features and Limitation](features-and-Limitation.md)
 * [Implementation improvements](implementation-improvements.md)
-* [New developments](new-developments.md)
+* [New developments](new-developments)
 
