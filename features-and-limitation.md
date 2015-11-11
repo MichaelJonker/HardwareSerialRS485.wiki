@@ -1,4 +1,3 @@
-### Features and Limitation
 
 There are a few features and limitations that you should be aware of:
 
