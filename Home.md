@@ -18,7 +18,7 @@ Project page: https://github.com/MichaelJonker/HardwareSerialRS485
 
 An example of a hardware connection is given in Figure 1, which shows the connection of the RO, DI, RE\* and DE lines of an RS485 transceiver to the Atmega/Arduino. Connecting the enable lines DE and RE\* to separate pins of the Atmega/Arduino, gives the software full control over the communication via RS485.
 
-![Figure 1](../images/Figure1.jpg)
+![Figure 1](images/Figure1.jpg)
 
 **Figure 1.**
 
@@ -27,7 +27,7 @@ Note that, apart from the RE\* pull up resistor, all other extra components in t
 
 The RS485 circuit can be implemented on a breadboard (Figure 2), soldered onto a shield (Figure 3), or included into a new PCboard design (Figures 4).
 
-![Figure 2](../images/Figure2.jpg)
+![Figure 2](images/Figure2.jpg)
 
 **Figure 2.** The simplest breadboard realization of the circuit shown in figure 1, based on the Arduino/Micro and a directly mounted RS485 transmitter IC.
 
