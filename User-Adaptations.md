@@ -28,3 +28,5 @@ In addition, the boards.txt file defines board sub-menus. After selecting a boar
 The predefined choices here are *RS485* and *no RS485*, but you can add as many configurations as you need (with different TxE, RxE\* connections, buffer space parameters, etc.).
 
 As mentioned earlier, the specification of the TxE and RxE\* mapping to the output pins of the Atmega use the native form and not the Arduino convention. The mapping is different on the Atmega328p boards and the Atmega32u4. For your convenience, the file boards.txt contains a table of how these Pin numbers map to Port numbers.
+
+* next: [RS485CommandResponse](RS485CommandResponse)
