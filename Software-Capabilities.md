@@ -16,3 +16,6 @@ It should be noted that message filtering in the presence of high bus occupancy 
 In a future version may, as an option, exploit the hardware addressing capabilities of the Atmega chip (see also future developments).
 
 Finally, a helper class Transaction provides support for message oriented transmission. Under control of this class, a message that fails during transmission, (bus occupancy, collision) will be retried after idle conditions are met. A call to endTransaction() will, if needed wait until the message is transmitted (not including acknowledgment) and report to the caller on the completion status.
+
+
+* next: [Example Code](example-code)
