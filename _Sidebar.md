@@ -9,9 +9,12 @@
 #### [Installation and Deployment](installation-and-deployment)
 * [Serial Object Definitions](serial-object-definitions)
 * [User Adaptations](user-adaptations)
-* [RS485CommandResponse](RS485CommandResponse)
 * [Leonardo and Micro Support](Leonardo-Micro-Support)
 * [Message Oriented Transmission](message-oriented-transmission)
+
+Examples:
+* [RS485CommandResponse](RS485CommandResponse)
+* [RS485_USB](RS485_USB)
 
 #### [Future developments](future-developments)
 * [Bugs](bugs)
