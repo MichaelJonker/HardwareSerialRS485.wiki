@@ -11,22 +11,21 @@ You are advised to create the following nested folder structure in your project 
 
 `<myArduinoProjectFolder>/hardware/HardwareSerialRS485/avr`
 
-where you should replace <*myArduinoProjectFolder*> with the name of your project folder, i.e. the folder where all your sketch folders are located as well as the libraries folder:
+where you should replace <*myArduinoProjectFolder*> with the name of your project folder, i.e. the folder where all your sketch folders are located as well as the libraries folder.
 
 
-Then, copy into this folder the file `boards.txt` and, if needed, the file `HardwareSerialRS485_configuration.h`, 
-which you can find both in the folder:
+Then, copy into this folder the file `boards.txt` and, if needed (see second bulleted item above), the file `HardwareSerialRS485_configuration.h`. Both files can be find in the folder:
 `<myArduinoProjectFolder>/libraries/HardwareSerialRS485/src`
 
 
 #### Adapting boards.txt
 The boards.txt file can be adapted to define the c++ preprocessor macros that tailor the definition of your HardwareSerialRS485 classes. If no definitions are given, then the HardwareSerialRS485_configuration.h file provides proper default values as described above.
 
-In the example boards.txt file that comes with the HardwareSerialRS485 library you will see the definition of two boards *Arduino UNO with RS485* and *Arduino Micro with RS485*. If you want to add other boards with RS485, then the examples should provide enough information to add this yourself. These boards will appear in the IDE under the Tools menu.
+In the example boards.txt file that comes with the HardwareSerialRS485 library you will see the definition of two boards: *Arduino UNO with RS485* and *Arduino Micro with RS485*. If you want to add other boards with RS485, then the examples should provide enough information to add this yourself. These boards will appear in the IDE under the Tools menu.
 In addition, the boards.txt file defines board sub-menus. After selecting a board defined in the boards.txt file you will see a new sub-menu item right below the selected board menu item.
 
 The predefined choices here are *RS485* and *no RS485*, but you can add as many configurations as you need (with different TxE, RxE\* connections, buffer space parameters, etc.).
 
 As mentioned earlier, the specification of the TxE and RxE\* mapping to the output pins of the Atmega use the native form and not the Arduino convention. The mapping is different on the Atmega328p boards and the Atmega32u4. For your convenience, the file boards.txt contains a table of how these Pin numbers map to Port numbers.
 
-* next: [RS485CommandResponse](RS485CommandResponse)
+* next: [Leonardo and Micro Support](Leonardo-Micro-Support)
