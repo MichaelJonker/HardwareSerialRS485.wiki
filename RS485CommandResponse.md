@@ -20,3 +20,6 @@ Programming the RS232 expiration time with message `{S*EXPL=...}`, will set the 
 
 When the RS485CommandResponse sketch starts up, it will first produce a sequence of flashes on the DE and RE* LEDs (see fig 1.). Subsequently, the demo will send an ALIVE message and a memory statistics report to the RS232 console.
 Depending on the value of RS232ExpirationTime, and whether data over RS232 was available or not, the demo will then switch to RS485 mode.
+
+
+* next: [Leonardo and Micro Support](Leonardo-Micro-Support)
