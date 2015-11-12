@@ -1,6 +1,6 @@
-There are several ways to tailor the Serial Object defintion:
+There are several possibilities to tailor the Serial Object defintion:
 
-* The recommended way is to define your own configurations by adding a boards.txt file. This mechanism provides sufficient means to configure 99% of your needs. This option is explained in full detail below.
+* The recommended way is to define your own configurations by adding a boards.txt file as explained below. This mechanism provides sufficient means to configure 99% of your needs.
 
 * In case the boards.txt file does not provide the full required flexibility you need, you can adapt a copy of the HardwareSerialRS485_configuration.h header file that you have placed in the same folder as the boards.txt file. In this case you should make sure that the ...build.extra_flags definitions in your boards.txt file contain the string `"-I{runtime.platform.path}"`. This will ensure that the folder containing your copy of the HardwareSerialRS485_configuration.h is part of the include search paths. Omitting this inclusion will cause the HardwareSerialRS485_configuration.h header file distributed with the library file to be included.
 
@@ -14,8 +14,8 @@ You are advised to create the following nested folder structure in your project 
 where you should replace <*myArduinoProjectFolder*> with the name of your project folder, i.e. the folder where all your sketch folders are located as well as the libraries folder:
 
 
-Then, copy into this folder the files `HardwareSerialRS485_configuration.h` and `boards.txt`
-which you can find in the folder:
+Then, copy into this folder the file `boards.txt` and, if needed, the file `HardwareSerialRS485_configuration.h`, 
+which you can find both in the folder:
 `<myArduinoProjectFolder>/libraries/HardwareSerialRS485/src`
 
 
