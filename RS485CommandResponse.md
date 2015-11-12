@@ -1,7 +1,5 @@
 ### Usage of RS485CommandResponse example sketch
 
-As the RS485CommandResponse sketch has evolved to a somewhat more complex application, some extra clarification is given here.
-
 The RS485CommandResponse sketch is implemented as a message oriented application, i.e. incoming messages are decoded and executed. Depending on the request, the sketch may reply with zero, one or more messages. The sketch may also send unsolicited messages (in this particular case it may send out so called *breathing messages*).
 
 All application specific parameters are maintained in the class ApplicationControl (embedded in the sketch file). Four of these parameters (ApplicationType, SlaveId, Priority, RS232ExpirationTime) are read upon start up from the EEPROM. Three of these parameters can be updated, and saved on the EEPROM with the following (case sensitive!)  user commands to be given over the active communication channel (i.e. which is either the RS485 or the RS232 based Console):
