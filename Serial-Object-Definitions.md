@@ -92,3 +92,5 @@ In the following a short description and options for the various definitions are
 * `RS485configuration_HardwareSerialRS485_3`
 
   there is no default definition for this class. If the user would like to define this class (on a device where USART3 exists) he will have to provide this definition.
+
+* next: [User Adaptations](user-adaptations)
