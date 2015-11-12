@@ -32,4 +32,4 @@ Figure 6 shows the test setup used by the author to develop the HardwareSerialRS
 ![Figure6.jpg](images/Figure6.jpg)
 **Figure 6.**
 
-* next: [Hardware Connection](hardware-connection)
+* next: [Software Capabilities](software-capabilities)
