@@ -14,3 +14,6 @@ Release history: https://github.com/MichaelJonker/HardwareSerialRS485/releases
 * [Software Capabilities](software-capabilities)
 * [Example Code](example-code)
 * [Host Interface](host-interface)
+
+### Important:
+The current release does not work with IDE 1.6.6 and above. A fix will be issued soon.
