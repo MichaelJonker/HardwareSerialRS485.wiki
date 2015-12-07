@@ -2,9 +2,9 @@ There are several possibilities to tailor the Serial Object defintion:
 
 * The recommended way is to define your own configurations by adding a boards.txt file as explained below. This mechanism provides sufficient means to configure 99% of your needs.
 
-* In case the boards.txt file does not provide the full required flexibility you need, you can adapt a copy of the HardwareSerialRS485_configuration.h header file that you have placed in the same folder as the boards.txt file. In this case you should make sure that the ...build.extra_flags definitions in your boards.txt file contain the string `"-I{runtime.platform.path}"`. This will ensure that the folder containing your copy of the HardwareSerialRS485_configuration.h is part of the include search paths. Omitting this inclusion will cause the HardwareSerialRS485_configuration.h header file distributed with the library file to be included.
+* In case the boards.txt file does not provide the full required flexibility you need, you can adapt a copy of the header file HardwareSerialRS485_configuration.h that you have placed in the utility subfolder (to be created if not existing) of the same folder as where the boards.txt file. In this case you should make sure that the ...cpp.extra_flags definitions in your boards.txt file contain the string `"-I{runtime.platform.path}"`. This will ensure that your copy of the HardwareSerialRS485_configuration.h is in the include search paths.
 
-* Finally you could hack the HardwareSerialRS485_configuration.h version which is the folder libraries/HardwareSerialRS485/src and adapt it to you needs. This may be the fastest way, but is **not recommended**: you will not profit from multiple board configuration options and installing a new release of the library will undo your changes.
+* Finally you could hack the HardwareSerialRS485_configuration.h version which is the folder libraries/HardwareSerialRS485/src/utility and adapt it to you needs. This may be the fastest way, but is **not recommended**: you will not profit from multiple board configuration options and installing a new release of the library will undo your changes.
 
 #### Making your personal copy of the configuration files
 You are advised to create the following nested folder structure in your project space:
@@ -14,8 +14,8 @@ You are advised to create the following nested folder structure in your project 
 where you should replace <*myArduinoProjectFolder*> with the name of your project folder, i.e. the folder where all your sketch folders are located as well as the libraries folder.
 
 
-Then, copy into this folder the file `boards.txt` and, if needed (see second bulleted item above), the file `HardwareSerialRS485_configuration.h`. Both files can be find in the folder:
-`<myArduinoProjectFolder>/libraries/HardwareSerialRS485/src`
+Then, copy into this folder the file `boards.txt` and the file `DisableHardwareSerial.h`. Both files can be found in the folder:
+`<myArduinoProjectFolder>/libraries/HardwareSerialRS485/extras`
 
 
 #### Adapting boards.txt
