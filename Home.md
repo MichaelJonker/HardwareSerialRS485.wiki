@@ -16,4 +16,4 @@ Release history: https://github.com/MichaelJonker/HardwareSerialRS485/releases
 * [Host Interface](host-interface)
 
 ### Important:
-The current release does not work with IDE 1.6.6 and above. A fix will be issued soon.
+The library versions prior to 2.2.0 do not work with IDE 1.6.6 and above. With library version 2.2.0 this issue is fixed.
