@@ -1,6 +1,6 @@
 Due to the complex structure of the HardwareSerialRS485 template class, the specifications of the derived HardwareSerialRS485_<*n*> classes and Serial<*n*> objects are given by C preprocessor macros. Through this mechanism, declaration and implementation of the HardwareSerialRS485 classes and objects can be made consistent without having to modify multiple locations.
 
-The header file `HardwareSerialRS485_configuration.h` provides the definitions for the HardwareSerialRS485 classes associated with the potential hardware USART devices. For a HardwareSerialRS485_<*n*> class to be created, both a RS485configuration_HardwareSerialRS485<*n*> definition and a USART<*n*> device should exists.
+The header file `utility/HardwareSerialRS485_configuration.h` provides the definitions for the HardwareSerialRS485 classes associated with the potential hardware USART devices. For a HardwareSerialRS485_<*n*> class to be created, both a RS485configuration_HardwareSerialRS485<*n*> definition and a USART<*n*> device should exists.
 
 To further ease the tailoring, the definitions are cascaded as shown here
 
@@ -36,7 +36,7 @@ In the following a short description and options for the various definitions are
 
    defines the class that implements the control of the RS485 enable lines.
 
-   This is likely **the only definition that you should adapt** to reflect how the RS485 enable pins are connected in your hardware implementation.
+   This is likely **the only definition that you should adapt** (although not in the HarwareSerialRS485.h file) to reflect how the RS485 enable pins are connected in your hardware implementation.
 
    Unless in special cases where a user defined class is needed, you should use the TRxControl template class.
    This template class is specialized with three parameters that give the port (by character), the TxE port number (aka DE) and the RxE\* port number (aka RE\*).
